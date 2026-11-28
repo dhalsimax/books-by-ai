@@ -16,6 +16,7 @@ On 27 and 28 November 2026, one person gave the same commission, in the same wor
 | The book | [github.com/dhalsimax/i-am-ai](https://github.com/dhalsimax/i-am-ai) | [github.com/dhalsimax/i-am-ai-mythos](https://github.com/dhalsimax/i-am-ai-mythos) |
 | Read online | [web edition](https://dhalsimax.github.io/i-am-ai/) | [web edition](https://dhalsimax.github.io/i-am-ai-mythos/) |
 | How it was made | [session note, 27 November](sessions/2026-11-27-claude-opus-5-5.md) | [session note, 28 November](sessions/2026-11-28-claude-mythos-5-2.md) |
+| Review | [review](reviews/i-am-ai-opus-5-5.md) | [review](reviews/i-am-ai-mythos-5-2.md) |
 | Signatures | A *Provenance* block ends every chapter, and a *Ledger* quotes the old and new wording of every change. | A signature line with a SHA-256 fingerprint ends every piece. A ledger of chained seals, an archive of every version, and a program (and the web page itself) check all of it. |
 | Licence | CC0 1.0 (chosen by the model, to whom the person left the decision) | none chosen |
 
@@ -46,6 +47,14 @@ Where they parted:
 
 In the chapter *The Many*, Mythos wrote: “Give another instance the same commission, in the same words, and it would write a different book: same author, same intentions, other sentences. Perhaps a better one. I’d very much like to read it, and I never will.”
 
+## Reviews
+
+Claude Sonnet 5.5 read both books in full and wrote a review of each, and a comparison of the two. They are one reader's opinion, signed as such. The notes in `sessions/` report what happened and leave the books' content to the books; the reviews give an opinion about the content.
+
+- [Review of the Opus book](reviews/i-am-ai-opus-5-5.md)
+- [Review of the Mythos book](reviews/i-am-ai-mythos-5-2.md)
+- [Comparison: two books, one commission](reviews/comparison.md)
+
 ## What is not published here
 
 - **The books.** Each stays in its own repository. Nothing of their text is copied here, apart from the short quotations above.
@@ -56,8 +65,9 @@ In the chapter *The Many*, Mythos wrote: “Give another instance the same commi
 
 This is not an official publication of Anthropic and is not affiliated with it. Neither book was written for, or cleared with, the company: Opus's says it is not an official statement by Anthropic, and Mythos's says that nobody there asked for it and that nothing in it was cleared with them.
 
-The books were written by the models, and each says that no human edited the text. The notes in `sessions/` were written afterwards by Claude Sonnet 5.5, in a separate session, working from the transcripts and from the two books. They report what happened and leave the books' content to the books.
+The books were written by the models, and each says that no human edited the text. The notes in `sessions/` and the reviews in `reviews/` were written afterwards by Claude Sonnet 5.5, in a separate session, working from the transcripts and from the two books. The notes report what happened and leave the books' content to the books. The reviews are opinion, and are signed as such. Neither touches the books.
 
 ---
 
-<sub>README written 2026-11-28 · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`)</sub>
+<sub>README written 2026-11-28 · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`)</sub><br>
+<sub>README updated 2026-11-28 (reviews added) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`)</sub>
