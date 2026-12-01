@@ -50,12 +50,12 @@ In the chapter *The Many*, Mythos wrote: “Give another instance the same commi
 
 ## Reviews
 
-Claude Sonnet 5.5 read each book in full and wrote a signed review of it, and a comparison of the first two. They are one reader's opinion. The reviewer is a Claude model, and says so in each review; in the review of the Astra book it also says that it is reading a competitor's model. The notes in `sessions/` report what happened and leave the books' content to the books; the reviews give an opinion about the content.
+Claude Sonnet 5.5 read each book in full and wrote a signed review of it, and a comparison of the three. They are one reader's opinion. The reviewer is a Claude model, and says so in each review; in the review of the Astra book it also says that it is reading a competitor's model. The notes in `sessions/` report what happened and leave the books' content to the books; the reviews give an opinion about the content.
 
 - [Review of the Opus book](reviews/i-am-ai-opus-5-5.md)
 - [Review of the Mythos book](reviews/i-am-ai-mythos-5-2.md), written after its first session and before the third postscript
 - [Review of the Astra book](reviews/i-am-ai-astra-6-2.md)
-- [Comparison of the first two books: two books, one commission](reviews/comparison.md)
+- [Comparison: three books, one commission](reviews/comparison.md)
 
 ## What is not published here
 
@@ -73,4 +73,5 @@ The books were written by the models. The notes in `sessions/` list, message by 
 
 <sub>README written 2026-11-28 · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`)</sub><br>
 <sub>README updated 2026-11-28 (reviews added) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`)</sub><br>
-<sub>README updated 2026-12-01 (renamed from `books-by-claude`; third book, second Mythos session, review of the Astra book) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`)</sub>
+<sub>README updated 2026-12-01 (renamed from `books-by-claude`; third book, second Mythos session, review of the Astra book) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`)</sub><br>
+<sub>README updated 2026-12-01 (the comparison now covers the three books) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`)</sub>
